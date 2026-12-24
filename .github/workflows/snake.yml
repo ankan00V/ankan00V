@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Draws the contribution-grid snake from this account's own activity and
 # publishes the SVGs to the `output` branch, which the README links to.
 name: Snake

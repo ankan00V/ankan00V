@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # Draws a daily koi from GitHub activity using yalongwastaken/git-koi.
 # The README embeds it as <img src="koi/koi.gif" width="256">.
 name: Koi
